@@ -1,0 +1,60 @@
+@use "../../styles/variables" as *;
+
+.vehicle-details{
+    &__details_container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        padding-top: 1rem;
+
+
+        & > div {
+            padding: 1rem;
+            background-color: #f5fafa;
+            border-radius: 8px;
+            border-left: 3px solid #335fe1;
+        }
+
+        label{
+            font-size: 12px;
+            color: #a2a5ae;
+            font-weight: 600;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 0.2rem;
+        }
+
+        p{
+            margin: 0;
+            font-size: 1rem;
+            font-weight: 900;
+        }
+    }
+
+    &__vehicle_number{
+        font-size: 1.3rem;
+        font-weight: 900;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    &__driver_name{
+        font-size: 0.875rem;
+        color: #a2a5ae;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid #e0e0e0;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    &__location{
+        p{
+            background-color: #f0f0f5;
+            padding-left: 5px;
+            padding-top: 2px;
+        }
+    }
+}

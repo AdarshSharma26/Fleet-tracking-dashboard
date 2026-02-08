@@ -1,0 +1,29 @@
+@use "../../styles/variables" as *;
+
+.chip{
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 12px;
+    background-color: #f4f1f1;
+    color: #333;
+    font-size: 12px;
+
+    &__label{
+        font-weight: 900;
+    }
+
+    &--delivered {
+        background-color: rgb(219, 246, 220);
+        color: rgb(17, 170, 25);
+    }
+
+    &--idle {
+        background-color: #f4f1f1;
+        color: #333;
+    }
+
+    &--enroute {
+        background-color: $color-primary;
+        color: rgb(17, 88, 175)
+    }
+}
